@@ -191,5 +191,3 @@ docker run --platform linux/amd64 -d -p 8000:8000 --name eta-service quickbite-e
 3. **Hard** — Convert the Dockerfile to a **multi-stage build** and cut the image size by 40%
 
 ---
-
-Made with 🐳 for **Future with Shivank**
